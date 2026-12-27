@@ -1,0 +1,50 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.sam.sokoun'
+    compileSdk 34
+    defaultConfig {
+        applicationId "com.sam.sokoun"
+        minSdk 26
+        targetSdk 34
+        versionCode 2
+        versionName "1.1"
+        resConfigs "ar", "en"
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_11; targetCompatibility JavaVersion.VERSION_11 }
+    signingConfigs {
+        release {
+            // The release key is not in this tree. It and its passwords are held
+            // outside the source and passed in through the environment:
+            //   SOKOUN_KEYSTORE, SOKOUN_KEY_ALIAS, SOKOUN_STORE_PASS, SOKOUN_KEY_PASS
+            def ks = System.getenv('SOKOUN_KEYSTORE')
+            if (ks) {
+                storeFile file(ks)
+                storePassword System.getenv('SOKOUN_STORE_PASS')
+                keyAlias System.getenv('SOKOUN_KEY_ALIAS') ?: 'sokoun'
+                keyPassword System.getenv('SOKOUN_KEY_PASS')
+            }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            // With no key in the environment the release build is signed with the
+            // debug key, so the tree still builds and installs for testing. A build
+            // made that way cannot be published: it will not update an installed copy.
+            signingConfig System.getenv('SOKOUN_KEYSTORE') ? signingConfigs.release : signingConfigs.debug
+        }
+    }
+    testOptions { unitTests { includeAndroidResources = true } }
+    lint { abortOnError false; checkReleaseBuilds false }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'androidx.core:core:1.13.1'
+    implementation 'androidx.recyclerview:recyclerview:1.3.2'
+    implementation 'com.google.android.material:material:1.12.0'
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.robolectric:robolectric:4.11.1'
+    testImplementation 'androidx.test:core:1.5.0'
+}

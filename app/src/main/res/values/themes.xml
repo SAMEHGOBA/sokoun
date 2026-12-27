@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.Sokoun" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/onPrimary</item>
+        <item name="colorPrimaryContainer">@color/primaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/onPrimaryContainer</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorOnSecondary">@color/onSecondary</item>
+        <item name="colorSecondaryContainer">@color/secondaryContainer</item>
+        <item name="colorOnSecondaryContainer">@color/onSecondaryContainer</item>
+        <item name="colorTertiary">@color/tertiary</item>
+        <item name="colorOnTertiary">@color/onTertiary</item>
+        <item name="colorTertiaryContainer">@color/tertiaryContainer</item>
+        <item name="colorOnTertiaryContainer">@color/onTertiaryContainer</item>
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/onError</item>
+        <item name="colorErrorContainer">@color/errorContainer</item>
+        <item name="colorOnErrorContainer">@color/onErrorContainer</item>
+        <item name="android:colorBackground">@color/surface</item>
+        <item name="colorOnBackground">@color/onSurface</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/onSurface</item>
+        <item name="colorSurfaceVariant">@color/surfaceVariant</item>
+        <item name="colorOnSurfaceVariant">@color/onSurfaceVariant</item>
+        <item name="colorSurfaceInverse">@color/inverseSurface</item>
+        <item name="colorOnSurfaceInverse">@color/inverseOnSurface</item>
+        <item name="colorOutline">@color/outline</item>
+        <item name="colorOutlineVariant">@color/outlineVariant</item>
+        <item name="colorSurfaceDim">@color/surfaceDim</item>
+        <item name="colorSurfaceBright">@color/surfaceContainerLowest</item>
+        <item name="colorSurfaceContainerLowest">@color/surfaceContainerLowest</item>
+        <item name="colorSurfaceContainerLow">@color/surfaceContainerLow</item>
+        <item name="colorSurfaceContainer">@color/surfaceContainer</item>
+        <item name="colorSurfaceContainerHigh">@color/surfaceContainerHigh</item>
+        <item name="colorSurfaceContainerHighest">@color/surfaceContainerHighest</item>
+        <item name="colorPrimaryInverse">@color/inversePrimary</item>
+
+        <item name="android:fontFamily">@font/cairo</item>
+        <item name="fontFamily">@font/cairo</item>
+        <item name="android:windowBackground">@color/surface</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/surfaceContainer</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
+        <item name="android:enforceStatusBarContrast" tools:targetApi="29">false</item>
+        <item name="android:enforceNavigationBarContrast" tools:targetApi="29">false</item>
+
+        <item name="shapeAppearanceCornerExtraSmall">@style/Shape.CornerXS</item>
+        <item name="shapeAppearanceCornerSmall">@style/Shape.CornerS</item>
+        <item name="shapeAppearanceCornerMedium">@style/Shape.CornerM</item>
+        <item name="shapeAppearanceCornerLarge">@style/Shape.CornerL</item>
+        <item name="shapeAppearanceCornerExtraLarge">@style/Shape.CornerXL</item>
+
+        <item name="materialCardViewStyle">@style/Widget.Sokoun.Card</item>
+        <item name="materialButtonStyle">@style/Widget.Sokoun.Button</item>
+        <item name="materialSwitchStyle">@style/Widget.Sokoun.Switch</item>
+        <item name="chipStyle">@style/Widget.Sokoun.Chip</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Sokoun.Dialog</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.Sokoun.BottomSheet</item>
+
+        <item name="textAppearanceDisplayLarge">@style/TADisplayLarge</item>
+        <item name="textAppearanceDisplayMedium">@style/TADisplayMedium</item>
+        <item name="textAppearanceDisplaySmall">@style/TADisplaySmall</item>
+        <item name="textAppearanceHeadlineLarge">@style/TAHeadlineLarge</item>
+        <item name="textAppearanceHeadlineMedium">@style/TAHeadlineMedium</item>
+        <item name="textAppearanceHeadlineSmall">@style/TAHeadlineSmall</item>
+        <item name="textAppearanceTitleLarge">@style/TATitleLarge</item>
+        <item name="textAppearanceTitleMedium">@style/TATitleMedium</item>
+        <item name="textAppearanceTitleSmall">@style/TATitleSmall</item>
+        <item name="textAppearanceBodyLarge">@style/TABodyLarge</item>
+        <item name="textAppearanceBodyMedium">@style/TABodyMedium</item>
+        <item name="textAppearanceBodySmall">@style/TABodySmall</item>
+        <item name="textAppearanceLabelLarge">@style/TALabelLarge</item>
+        <item name="textAppearanceLabelMedium">@style/TALabelMedium</item>
+        <item name="textAppearanceLabelSmall">@style/TALabelSmall</item>
+    </style>
+
+    <style name="Theme.Sokoun.Splash" parent="Theme.Sokoun" />
+
+    <style name="Shape.CornerXS" parent=""><item name="cornerFamily">rounded</item><item name="cornerSize">6dp</item></style>
+    <style name="Shape.CornerS" parent=""><item name="cornerFamily">rounded</item><item name="cornerSize">12dp</item></style>
+    <style name="Shape.CornerM" parent=""><item name="cornerFamily">rounded</item><item name="cornerSize">18dp</item></style>
+    <style name="Shape.CornerL" parent=""><item name="cornerFamily">rounded</item><item name="cornerSize">24dp</item></style>
+    <style name="Shape.CornerXL" parent=""><item name="cornerFamily">rounded</item><item name="cornerSize">30dp</item></style>
+    <style name="Shape.Button" parent=""><item name="cornerFamily">rounded</item><item name="cornerSize">20dp</item></style>
+    <style name="Shape.Pill" parent=""><item name="cornerFamily">rounded</item><item name="cornerSize">50%</item></style>
+
+    <style name="Widget.Sokoun.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="shapeAppearance">@style/Shape.CornerXL</item>
+        <item name="cardBackgroundColor">@color/surfaceContainerLow</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeWidth">0dp</item>
+        <item name="rippleColor">?attr/colorPrimary</item>
+    </style>
+
+    <style name="Widget.Sokoun.CardTonal" parent="Widget.Sokoun.Card">
+        <item name="cardBackgroundColor">@color/secondaryContainer</item>
+    </style>
+
+    <style name="Widget.Sokoun.Button" parent="Widget.Material3.Button">
+        <item name="shapeAppearance">@style/Shape.Button</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:textAppearance">@style/TALabelLarge</item>
+    </style>
+
+    <style name="Widget.Sokoun.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="shapeAppearance">@style/Shape.Button</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:textAppearance">@style/TALabelLarge</item>
+    </style>
+
+    <style name="Widget.Sokoun.Button.Text" parent="Widget.Material3.Button.TextButton">
+        <item name="shapeAppearance">@style/Shape.Button</item>
+        <item name="android:textAppearance">@style/TALabelLarge</item>
+    </style>
+
+    <style name="Widget.Sokoun.Switch" parent="Widget.Material3.CompoundButton.MaterialSwitch" />
+
+    <style name="Widget.Sokoun.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="shapeAppearance">@style/Shape.CornerS</item>
+    </style>
+
+    <style name="Widget.Sokoun.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@android:color/transparent</item>
+        <item name="titleTextAppearance">@style/TAHeadlineSmall</item>
+    </style>
+
+    <style name="ThemeOverlay.Sokoun.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="shapeAppearanceOverlay">@style/Shape.CornerXL</item>
+    </style>
+
+    <style name="ThemeOverlay.Sokoun.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.Sokoun.BottomSheet</item>
+    </style>
+
+    <style name="Widget.Sokoun.BottomSheet" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="shapeAppearanceOverlay">@style/Shape.TopCornerXL</item>
+    </style>
+    <style name="Shape.TopCornerXL" parent="">
+        <item name="cornerFamilyTopLeft">rounded</item><item name="cornerFamilyTopRight">rounded</item>
+        <item name="cornerSizeTopLeft">30dp</item><item name="cornerSizeTopRight">30dp</item>
+        <item name="cornerFamilyBottomLeft">rounded</item><item name="cornerFamilyBottomRight">rounded</item>
+        <item name="cornerSizeBottomLeft">0dp</item><item name="cornerSizeBottomRight">0dp</item>
+    </style>
+
+    <style name="TADisplayLarge" parent="TextAppearance.Material3.DisplayLarge"><item name="android:fontFamily">@font/cairo</item><item name="fontFamily">@font/cairo</item></style>
+    <style name="TADisplayMedium" parent="TextAppearance.Material3.DisplayMedium"><item name="android:fontFamily">@font/cairo</item><item name="fontFamily">@font/cairo</item></style>
+    <style name="TADisplaySmall" parent="TextAppearance.Material3.DisplaySmall"><item name="android:fontFamily">@font/cairo</item><item name="fontFamily">@font/cairo</item></style>
+    <style name="TAHeadlineLarge" parent="TextAppearance.Material3.HeadlineLarge"><item name="android:fontFamily">@font/cairo</item><item name="fontFamily">@font/cairo</item></style>
+    <style name="TAHeadlineMedium" parent="TextAppearance.Material3.HeadlineMedium"><item name="android:fontFamily">@font/cairo</item><item name="fontFamily">@font/cairo</item></style>
+    <style name="TAHeadlineSmall" parent="TextAppearance.Material3.HeadlineSmall"><item name="android:fontFamily">@font/cairo</item><item name="fontFamily">@font/cairo</item></style>
+    <style name="TATitleLarge" parent="TextAppearance.Material3.TitleLarge"><item name="android:fontFamily">@font/cairo</item><item name="fontFamily">@font/cairo</item></style>
+    <style name="TATitleMedium" parent="TextAppearance.Material3.TitleMedium"><item name="android:fontFamily">@font/cairo</item><item name="fontFamily">@font/cairo</item></style>
+    <style name="TATitleSmall" parent="TextAppearance.Material3.TitleSmall"><item name="android:fontFamily">@font/cairo</item><item name="fontFamily">@font/cairo</item></style>
+    <style name="TABodyLarge" parent="TextAppearance.Material3.BodyLarge"><item name="android:fontFamily">@font/cairo</item><item name="fontFamily">@font/cairo</item></style>
+    <style name="TABodyMedium" parent="TextAppearance.Material3.BodyMedium"><item name="android:fontFamily">@font/cairo</item><item name="fontFamily">@font/cairo</item></style>
+    <style name="TABodySmall" parent="TextAppearance.Material3.BodySmall"><item name="android:fontFamily">@font/cairo</item><item name="fontFamily">@font/cairo</item></style>
+    <style name="TALabelLarge" parent="TextAppearance.Material3.LabelLarge"><item name="android:fontFamily">@font/cairo</item><item name="fontFamily">@font/cairo</item></style>
+    <style name="TALabelMedium" parent="TextAppearance.Material3.LabelMedium"><item name="android:fontFamily">@font/cairo</item><item name="fontFamily">@font/cairo</item></style>
+    <style name="TALabelSmall" parent="TextAppearance.Material3.LabelSmall"><item name="android:fontFamily">@font/cairo</item><item name="fontFamily">@font/cairo</item></style>
+</resources>
